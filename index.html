@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">MOVIE-PORTAL</div>
+      <ul>
+        <li onclick="showPage('home')">Home</li>
+        <li onclick="showPage('search-page')">Search</li>
+        <li onclick="showPage('favorites-page')">Favorites</li>
+      </ul>
+    </nav>
+
+    <section id="home" class="page">
+      <h1 class="title">Trending Movies</h1>
+      <div id="popular-movies" class="movie-grid"></div>
+    </section>
+
+    <section id="search-page" class="page" style="display: none">
+      <h1 class="title">Find a Movie</h1>
+      <div class="search-container">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Enter movie title..."
+        />
+        <button onclick="searchMovies()">Search</button>
+      </div>
+      <div id="search-results" class="movie-grid"></div>
+    </section>
+
+    <section id="favorites-page" class="page" style="display: none">
+      <h1 class="title">My Favorites</h1>
+      <div id="fav-movies" class="movie-grid"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
